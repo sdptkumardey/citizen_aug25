@@ -34,7 +34,12 @@ class _MemberDetailsState extends State<MemberDetails> {
 
     // Build URL from the simple global base
     final uri = Uri.parse('${g.d_url}/native_app/member_details.php')
-        .replace(queryParameters: {'id': memId}); // memId must be String
+        .replace(queryParameters: {
+          'id': memId,
+      't': DateTime.now().millisecondsSinceEpoch.toString(), // 👈 added timestamp
+    }); // memId must be String
+
+
 
     debugPrint('GET $uri');
 

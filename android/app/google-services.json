@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "370457616905",
+    "project_id": "citizen-3edd2",
+    "storage_bucket": "citizen-3edd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370457616905:android:b95371166b1668b6ee4ed8",
+        "android_client_info": {
+          "package_name": "com.krishnatech.citizenapp.citizen_aug25"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOUtntbOiB7DFyQa80N1EVD2vh57cR6B0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
